@@ -1,0 +1,28 @@
+{
+  "name": "npm-experiment",
+  "version": "1.0.0",
+  "description": "cs",
+  "license": "ISC",
+  "author": "zx",
+  "type": "module",
+  "main": "index.js",
+  "private": "true",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.39.5",
+    "@vitejs/plugin-react": "^6.4.0",
+    "eslint": "^9.39.5",
+    "globals": "^17.15.1",
+    "vite": "^8.4.4"
+  },
+  "dependencies": {
+    "@tanstack/react-query": "^5.108.9",
+    "plotly.js-dist-min": "^4.3.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  }
+}
